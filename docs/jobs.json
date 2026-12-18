@@ -1,6 +1,32 @@
 {
-  "last_updated": "2026-12-17T17:25+00:00",
+  "last_updated": "2026-12-18T17:00+00:00",
   "jobs": [
+    {
+      "id": "5c6bc3d6789c",
+      "title": "Communications Manager",
+      "district": "City of Bella Vista",
+      "location": "Bella Vista, AR",
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4741887",
+      "platform": "Paylocity",
+      "category": "marketing",
+      "genre": "community",
+      "match_reason": "communications manager",
+      "posted_date": "",
+      "first_seen": "2026-12-18"
+    },
+    {
+      "id": "91485e8848b8",
+      "title": "Communications Manager",
+      "district": "City of Bella Vista Ar",
+      "location": "",
+      "url": "https://talent.careersnwa.com/companies/city-of-bella-vista-ar/jobs/103377166-communications-manager#content",
+      "platform": "CareersNWA",
+      "category": "marketing",
+      "genre": "community",
+      "match_reason": "communications manager",
+      "posted_date": "",
+      "first_seen": "2026-12-18"
+    },
     {
       "id": "a4571625a011",
       "title": "Associate Brand Manager",

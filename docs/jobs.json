@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T17:00+00:00",
+  "last_updated": "2026-12-19T16:09+00:00",
   "jobs": [
     {
       "id": "5c6bc3d6789c",
@@ -13,6 +13,32 @@
       "match_reason": "communications manager",
       "posted_date": "",
       "first_seen": "2026-12-18"
+    },
+    {
+      "id": "be91cfb732f8",
+      "title": "Field Marketing Manager - Atlanta, GA",
+      "district": "Slim Chickens 2",
+      "location": "",
+      "url": "https://talent.careersnwa.com/companies/slim-chickens-2/jobs/103498689-field-marketing-manager-atlanta-ga#content",
+      "platform": "CareersNWA",
+      "category": "marketing",
+      "genre": "commercial",
+      "match_reason": "marketing manager",
+      "posted_date": "",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "0e724e82fd19",
+      "title": "Field Marketing Manager - Denver, CO",
+      "district": "Slim Chickens 2",
+      "location": "",
+      "url": "https://talent.careersnwa.com/companies/slim-chickens-2/jobs/103498685-field-marketing-manager-denver-co#content",
+      "platform": "CareersNWA",
+      "category": "marketing",
+      "genre": "commercial",
+      "match_reason": "marketing manager",
+      "posted_date": "",
+      "first_seen": "2026-12-19"
     },
     {
       "id": "91485e8848b8",

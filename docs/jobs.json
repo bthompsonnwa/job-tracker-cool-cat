@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T16:09+00:00",
+  "last_updated": "2026-12-20T16:25+00:00",
   "jobs": [
     {
       "id": "5c6bc3d6789c",
@@ -52,6 +52,19 @@
       "match_reason": "communications manager",
       "posted_date": "",
       "first_seen": "2026-12-18"
+    },
+    {
+      "id": "b431695555ac",
+      "title": "Marketing Manager",
+      "district": "Tyson Foods",
+      "location": "",
+      "url": "https://talent.careersnwa.com/companies/tyson-foods/jobs/102600474-marketing-manager#content",
+      "platform": "CareersNWA",
+      "category": "marketing",
+      "genre": "commercial",
+      "match_reason": "marketing manager",
+      "posted_date": "",
+      "first_seen": "2026-12-20"
     },
     {
       "id": "a4571625a011",

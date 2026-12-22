@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T20:32+00:00",
+  "last_updated": "2026-12-22T18:26+00:00",
   "jobs": [
     {
       "id": "5c6bc3d6789c",
@@ -65,19 +65,6 @@
       "match_reason": "marketing manager",
       "posted_date": "",
       "first_seen": "2026-12-20"
-    },
-    {
-      "id": "a4571625a011",
-      "title": "Associate Brand Manager",
-      "district": "Acosta",
-      "location": "",
-      "url": "https://talent.careersnwa.com/companies/acosta/jobs/102245751-associate-brand-manager#content",
-      "platform": "CareersNWA",
-      "category": "marketing",
-      "genre": "commercial",
-      "match_reason": "brand manager",
-      "posted_date": "",
-      "first_seen": "2026-12-08"
     }
   ],
   "sources": [

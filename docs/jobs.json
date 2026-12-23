@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T18:26+00:00",
+  "last_updated": "2026-12-23T18:20+00:00",
   "jobs": [
     {
       "id": "5c6bc3d6789c",
@@ -13,6 +13,32 @@
       "match_reason": "communications manager",
       "posted_date": "",
       "first_seen": "2026-12-18"
+    },
+    {
+      "id": "37b951842c1d",
+      "title": "Marketing & Outreach Specialist, Trades, Technology, and Outdoor Industries",
+      "district": "NWACC",
+      "location": "NWACC, Arkansas",
+      "url": "https://nwacc.wd1.myworkdayjobs.com/en-US/NWACC_External_Career_Site/job/NWACC-Arkansas/Marketing---Outreach-Specialist--Trades--Technology--and-Outdoor-Industries_JR-1328",
+      "platform": "Workday",
+      "category": "marketing",
+      "genre": "education",
+      "match_reason": "outreach specialist",
+      "posted_date": "Posted 29 Days Ago",
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "ceb8d764f8b8",
+      "title": "Communications Manager- ICHI (Springdale, AR)",
+      "district": "University of Arkansas for Medical Sciences",
+      "location": "",
+      "url": "https://talent.careersnwa.com/companies/university-of-arkansas-for-medical-sciences/jobs/103780991-communications-manager-ichi-springdale-ar#content",
+      "platform": "CareersNWA",
+      "category": "marketing",
+      "genre": "education",
+      "match_reason": "communications manager",
+      "posted_date": "",
+      "first_seen": "2026-12-23"
     },
     {
       "id": "be91cfb732f8",

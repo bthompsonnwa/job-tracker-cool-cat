@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T18:20+00:00",
+  "last_updated": "2026-12-24T18:01+00:00",
   "jobs": [
     {
       "id": "5c6bc3d6789c",
@@ -15,17 +15,43 @@
       "first_seen": "2026-12-18"
     },
     {
-      "id": "37b951842c1d",
-      "title": "Marketing & Outreach Specialist, Trades, Technology, and Outdoor Industries",
-      "district": "NWACC",
-      "location": "NWACC, Arkansas",
-      "url": "https://nwacc.wd1.myworkdayjobs.com/en-US/NWACC_External_Career_Site/job/NWACC-Arkansas/Marketing---Outreach-Specialist--Trades--Technology--and-Outdoor-Industries_JR-1328",
-      "platform": "Workday",
+      "id": "99eb89ac3240",
+      "title": "Website Marketing Specialist",
+      "district": "Tyson Foods",
+      "location": "",
+      "url": "https://talent.careersnwa.com/companies/tyson-foods/jobs/104001989-website-marketing-specialist#content",
+      "platform": "CareersNWA",
       "category": "marketing",
-      "genre": "education",
-      "match_reason": "outreach specialist",
-      "posted_date": "Posted 29 Days Ago",
-      "first_seen": "2026-12-23"
+      "genre": "commercial",
+      "match_reason": "marketing specialist",
+      "posted_date": "",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "a9b563a62076",
+      "title": "eCommerce Marketing Coordinator",
+      "district": "Benton Lane",
+      "location": "",
+      "url": "https://talent.careersnwa.com/companies/benton-lane/jobs/103968986-ecommerce-marketing-coordinator#content",
+      "platform": "CareersNWA",
+      "category": "marketing",
+      "genre": "commercial",
+      "match_reason": "marketing coordinator",
+      "posted_date": "",
+      "first_seen": "2026-12-24"
+    },
+    {
+      "id": "7215ae58c650",
+      "title": "Brand Manager",
+      "district": "Benton Lane",
+      "location": "",
+      "url": "https://talent.careersnwa.com/companies/benton-lane/jobs/103968984-brand-manager#content",
+      "platform": "CareersNWA",
+      "category": "marketing",
+      "genre": "commercial",
+      "match_reason": "brand manager",
+      "posted_date": "",
+      "first_seen": "2026-12-24"
     },
     {
       "id": "ceb8d764f8b8",
@@ -78,19 +104,6 @@
       "match_reason": "communications manager",
       "posted_date": "",
       "first_seen": "2026-12-18"
-    },
-    {
-      "id": "b431695555ac",
-      "title": "Marketing Manager",
-      "district": "Tyson Foods",
-      "location": "",
-      "url": "https://talent.careersnwa.com/companies/tyson-foods/jobs/102600474-marketing-manager#content",
-      "platform": "CareersNWA",
-      "category": "marketing",
-      "genre": "commercial",
-      "match_reason": "marketing manager",
-      "posted_date": "",
-      "first_seen": "2026-12-20"
     }
   ],
   "sources": [

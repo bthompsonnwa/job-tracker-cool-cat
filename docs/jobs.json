@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T19:11+00:00",
+  "last_updated": "2027-01-02T17:39+00:00",
   "jobs": [
     {
       "id": "5c6bc3d6789c",
@@ -13,19 +13,6 @@
       "match_reason": "communications manager",
       "posted_date": "",
       "first_seen": "2026-12-18"
-    },
-    {
-      "id": "e3dd6a56ac68",
-      "title": "Archivist",
-      "district": "Crystal Bridges / AWE",
-      "location": "Bentonville, AR",
-      "url": "https://awe.wd1.myworkdayjobs.com/en-US/Art_and_Wellness/job/Bentonville-AR/Archivist_JR2675",
-      "platform": "Workday",
-      "category": "library",
-      "genre": "community",
-      "match_reason": "archivist",
-      "posted_date": "Posted 30+ Days Ago",
-      "first_seen": "2027-01-01"
     },
     {
       "id": "99eb89ac3240",
